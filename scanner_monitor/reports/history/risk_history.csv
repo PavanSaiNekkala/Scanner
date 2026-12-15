@@ -2849,3 +2849,18 @@ Maximum Drawdown,0.18694936755528122
 Risk Violations,5.0
 Overall Risk Score,38.4
 Risk Rating,Critical
+Gross Exposure,1.0
+Net Exposure,1.0
+Portfolio Beta,1.0
+Portfolio Volatility,0.02095288608579041
+Annualized Volatility,0.332616754992402
+HHI,1.0
+Effective Positions,1.0
+Largest Position,1.0
+Sector Count,1.0
+Value at Risk,0.0289703874889929
+Expected Shortfall,0.043038339963377956
+Maximum Drawdown,0.1869493496995751
+Risk Violations,5.0
+Overall Risk Score,38.39
+Risk Rating,Critical

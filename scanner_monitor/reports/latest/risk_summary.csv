@@ -2,15 +2,15 @@ Metric,Value
 Gross Exposure,1.0
 Net Exposure,1.0
 Portfolio Beta,1.0
-Portfolio Volatility,0.020958903139197245
-Annualized Volatility,0.33271227275404125
+Portfolio Volatility,0.02094490020829528
+Annualized Volatility,0.3324899831172855
 HHI,1.0
 Effective Positions,1.0
 Largest Position,1.0
 Sector Count,1.0
-Value at Risk,0.02897134729585808
-Expected Shortfall,0.04303833231467348
-Maximum Drawdown,0.1869492720443521
+Value at Risk,0.02897029283949686
+Expected Shortfall,0.04303835147795153
+Maximum Drawdown,0.18694936755528122
 Risk Violations,5.0
-Overall Risk Score,38.38
+Overall Risk Score,38.4
 Risk Rating,Critical

@@ -1,7 +1,7 @@
 {
     "metadata": {
         "report_name": "Portfolio_Report",
-        "generated_at": "2026-12-31 16:38:05.799269+05:30",
+        "generated_at": "2026-12-31 23:21:54.255464+05:30",
         "version": "1.0",
         "daily_monitor_statistics": "{'active_trades': 1, 'target_hits': 0, 'stop_losses': 0, 'time_exits': 0, 'average_expected_return_pct': 14.535541496092302, 'average_current_return_pct': 0.0, 'average_risk_reward': 1.9999487941010816}"
     },
@@ -236,7 +236,7 @@
             "quality_decile": 10,
             "institutional_score": 82.5,
             "alpha_score": 87.65,
-            "execution_score": 57.86,
+            "execution_score": 57.87,
             "portfolio_fit_score": 87.8,
             "composite_score": 92.77,
             "institutional_percentile": 100.0,
@@ -263,8 +263,8 @@
             "weight_change": 1.0,
             "rebalance_action": "BUY",
             "turnover": 1.0,
-            "run_id": "20261231_163805",
-            "timestamp": "2026-12-31 16:38:05.775596+05:30"
+            "run_id": "20261231_232154",
+            "timestamp": "2026-12-31 23:21:54.228715+05:30"
         }
     ],
     "risk_summary": [
@@ -282,11 +282,11 @@
         },
         {
             "Metric": "Portfolio Volatility",
-            "Value": 0.021335338828436547
+            "Value": 0.021335337833650797
         },
         {
             "Metric": "Annualized Volatility",
-            "Value": 0.3386880040640596
+            "Value": 0.3386879882723254
         },
         {
             "Metric": "HHI",
@@ -306,15 +306,15 @@
         },
         {
             "Metric": "Value at Risk",
-            "Value": 0.029097584993175492
+            "Value": 0.029097472182979974
         },
         {
             "Metric": "Expected Shortfall",
-            "Value": 0.04483056590875288
+            "Value": 0.044830570596557824
         },
         {
             "Metric": "Maximum Drawdown",
-            "Value": 0.1869492720443521
+            "Value": 0.18694927204435202
         },
         {
             "Metric": "Risk Violations",
@@ -361,7 +361,7 @@
     ],
     "daily_monitor": [
         {
-            "scan_date": "2026-12-31 16:38:05",
+            "scan_date": "2026-12-31 23:21:54",
             "signal_date": "2026-12-31 00:00:00",
             "expected_exit_date": "2027-01-15 00:00:00",
             "ticker": "LAURUSLABS",
